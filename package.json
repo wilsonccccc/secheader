@@ -1,0 +1,39 @@
+{
+  "name": "secheader",
+  "version": "0.1.0",
+  "description": "Free zero-dependency HTTP security headers, CSP, HSTS & Set-Cookie auditor CLI & MCP server",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "secheader": "./bin/secheader.mjs"
+  },
+  "files": [
+    "bin/secheader.mjs",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://secheader.mayleaf.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mayleaf/secheader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mayleaf/secheader/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "security-headers",
+    "csp",
+    "hsts",
+    "appsec",
+    "devops",
+    "cli",
+    "owasp",
+    "set-cookie"
+  ]
+}
