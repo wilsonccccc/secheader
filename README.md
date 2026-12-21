@@ -1,5 +1,9 @@
 # SecHeader — Zero-Dependency HTTP Security Headers CLI & MCP Server
 
+<a href="https://glama.ai/mcp/servers/mayleaf/secheader">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/mayleaf/secheader/badge" alt="SecHeader MCP server" />
+</a>
+
 [![Web Scanner](https://img.shields.io/badge/Web%20Scanner-secheader.mayleaf.dev-0f172a?logo=shield)](https://secheader.mayleaf.dev)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-dev.mayleaf%2Fsecheader-10b981)](https://secheader.mayleaf.dev/api/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -7,7 +11,8 @@
 **Free zero-dependency Node.js CLI & Model Context Protocol (MCP) server** to audit any live HTTPS website's **10 OWASP HTTP security headers & `Set-Cookie` flags** (0–100 score, Grade `A+` to `F`) and generate copy-paste hardened configs for **Next.js, Vercel, Nginx, Cloudflare, and Apache**.
 
 - **Web Scanner (EN / KO):** [https://secheader.mayleaf.dev](https://secheader.mayleaf.dev) · [한국어 버전](https://secheader.mayleaf.dev/ko)
-- **Hosted Remote MCP Endpoint (Streamable HTTP):** `https://secheader.mayleaf.dev/api/mcp`
+- **Hosted Remote MCP Endpoint (Streamable HTTP):** [https://secheader.mayleaf.dev/api/mcp](https://secheader.mayleaf.dev/api/mcp)
+- **Glama MCP Directory:** [https://glama.ai/mcp/servers/mayleaf/secheader](https://glama.ai/mcp/servers/mayleaf/secheader) · [Glama Connector (`dev.mayleaf/secheader`)](https://glama.ai/mcp/connectors/dev.mayleaf/secheader)
 - **Official MCP Registry ID:** `dev.mayleaf/secheader`
 - **Pro Hardening Kit ($39 One-Time):** [https://secheader.mayleaf.dev/pro](https://secheader.mayleaf.dev/pro) (Next.js 15 Nonce CSP middleware, Nginx/Cloudflare/Apache templates, GitHub Action regression gate, SOC 2 evidence pack, Korean ISMS-P guide)
 
@@ -23,6 +28,23 @@ Connect any MCP client (Claude Desktop, Cursor, VS Code, Windsurf, Claude Code, 
     "secheader": {
       "type": "streamable-http",
       "url": "https://secheader.mayleaf.dev/api/mcp"
+    }
+  }
+}
+```
+
+Or run locally via stdio MCP (zero install):
+
+```bash
+npx -y github:mayleaf/secheader --mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "secheader": {
+      "command": "npx",
+      "args": ["-y", "github:mayleaf/secheader", "--mcp"]
     }
   }
 }
@@ -65,8 +87,8 @@ node bin/secheader.mjs --mcp
 Or invoke directly via `npx`:
 
 ```bash
-npx --yes github:mayleaf/secheader https://example.com
-npx --yes github:mayleaf/secheader --mcp
+npx -y github:mayleaf/secheader https://example.com
+npx -y github:mayleaf/secheader --mcp
 ```
 
 ### Local Stdio MCP Configuration
@@ -76,7 +98,7 @@ npx --yes github:mayleaf/secheader --mcp
   "mcpServers": {
     "secheader": {
       "command": "npx",
-      "args": ["--yes", "github:mayleaf/secheader", "--mcp"]
+      "args": ["-y", "github:mayleaf/secheader", "--mcp"]
     }
   }
 }
