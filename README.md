@@ -4,6 +4,8 @@
   <img width="380" height="200" src="https://glama.ai/mcp/servers/mayleaf/secheader/badge" alt="SecHeader MCP server" />
 </a>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mayleaf-secheader-66a89e85/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mayleaf-secheader-66a89e85)
+
 [![Web Scanner](https://img.shields.io/badge/Web%20Scanner-secheader.mayleaf.dev-0f172a?logo=shield)](https://secheader.mayleaf.dev)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-dev.mayleaf%2Fsecheader-10b981)](https://secheader.mayleaf.dev/api/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
